@@ -1,0 +1,34 @@
+"Phrases"
+{
+    "Unpausing"
+    {
+        "en"        "{blue}[{default}AutoPause{blue}] {default}All {green}crashed {default}players have reconnected.. {blue}Unpausing{default}!"
+        "pl"        "{blue}[{default}AutoPause{blue}] {default}Wszyscy gracze, którzy {green}zcrashowali, {default}ponownie się połączyli.. {blue}Wznawianie gry{default}!"
+    }
+
+    "Waiting"
+    {
+        "#format"   "{1:i},{2:t}"   // 1: remainingCrashers 2: remainingCrashers > 1 ? "players" : "player"
+        "en"        "{blue}[{default}AutoPause{blue}] {default}Waiting for {olive}{1} {default}more {green}crashed {default}{2} before automatic {blue}Unpause{default}!"
+        "pl"        "{blue}[{default}AutoPause{blue}] {default}Czekanie na {olive}{1} {default}pozostałych graczy z {olive}{2}{default}, którzy {green}zcrashowali{default}, przed {blue}wznowieniem gry{default}!"
+    }
+
+    "Crashed"
+    {
+        "#format"   "{1:N}"         // 1: client
+        "en"        "{blue}[{default}AutoPause{blue}] {olive}{1} {default}crashed."
+        "pl"        "{blue}[{default}AutoPause{blue}] {olive}{1} {default}zcrashował."
+    }
+
+    "players"
+    {
+        "en"        "players"
+        "pl"        "gracze"
+    }
+
+    "player"
+    {
+        "en"        "player"
+        "pl"        "gracz"
+    }
+}

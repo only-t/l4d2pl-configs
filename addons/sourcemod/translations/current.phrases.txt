@@ -1,0 +1,13 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"en"		"<{olive}Current{default}>"
+		"pl"		"<{olive}Current{default}>"
+	}
+	"Current"
+	{
+		"en"		"{green}%d%%{default}"
+		"pl"		"{green}%d%%{default}"
+	}
+}

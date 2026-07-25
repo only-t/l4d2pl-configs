@@ -1,0 +1,40 @@
+"Phrases"
+{
+	"SM help commands"
+	{
+		"en"			"SourceMod Help: Command Information"
+		"pl"			"SourceMod Help: Command Information"
+	}
+
+	"No description available"
+	{
+		"en"			"No description available"
+		"pl"			"Brak opisu"
+	}
+
+	"No commands available"
+	{
+		"en"			"No commands available"
+		"pl"			"Brak komend"
+	}
+
+	"Type sm_help to see more"
+	{
+		"#format"		"{1:d}"
+		"en"			"Type sm_help {1} to see more commands"
+		"pl"			"Wpisz sm_help {1} aby wyświetlić więcej komend"
+	}
+
+	"Entries n - m in page k"
+	{
+		"#format"		"{1:d},{2:d},{3:d}"
+		"en"			"Entries {1} - {2} in page {3}"
+		"pl"			"Entries {1} - {2} in page {3}"
+	}
+
+	"No matching results found"
+	{
+		"en"			"No matching results found"
+		"pl"			"Brak pasujących wyników"
+	}
+}

@@ -1,0 +1,44 @@
+"Phrases"
+{
+	"Map History"
+	{
+		"en"		"Map History"
+		"pl"		"Historia map"
+	}
+
+	"Map"
+	{
+		"en"		"[Map]"
+		"pl"		"[Mapa]"
+	}
+
+	"Started"
+	{
+		"en"		"[Started]"
+		"pl"		"[Rozpoczęto]"
+	}
+
+	"Played Time"
+	{
+		"en"		"[Played Time]"
+		"pl"		"[Czas gry]"
+	}
+
+	"Reason"
+	{
+		"en"		"[Reason for ending]"
+		"pl"		"[Powód końca]"
+	}
+
+	"Current Map"
+	{
+		"en"		"Current Map"
+		"pl"		"Obecna Mapa"
+	}
+
+	"ago"
+	{
+		"en"		"ago"
+		"pl"		"temu"
+	}
+}

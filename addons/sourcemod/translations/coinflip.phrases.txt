@@ -1,0 +1,32 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"en"       "[{olive}Coinflip{default}]"
+		"pl"       "[{olive}Coinflip{default}]"
+	}
+	"CoinflipHeads"
+	{
+        "#format"  "{1:s}"
+		"en"       "{olive}{1}{default} flipped a coin!\nIt's {olive}Heads{default}!"
+		"pl"       "{olive}{1}{default} rzucił monetą!\nWylądowała {olive}Reszką{default} do góry!"
+	}
+	"CoinflipTails"
+	{
+        "#format"  "{1:s}"
+		"en"       "{olive}{1}{default} flipped a coin!\nIt's {olive}Tails{default}!"
+		"pl"       "{olive}{1}{default} rzucił monetą!\nWylądowała {olive}Orłem{default} do góry!"
+	}
+    "SlowDownWarn"
+    {
+        "#format"  "{1:d}"
+        "en"       "Whoa there buddy, slow down. Wait at least {1} seconds."
+        "pl"       "Łoo heej, spokojnie. Zaczekaj jeszcze z {1} seconds."
+    }
+    "DiceRoll"
+    {
+        "#format"  "{1:s},{2:d},{3:d}"
+        "en"       "{olive}{1}{default} rolled a {olive}{2}{default} sided die!\nIt's {blue}{3}{default}!"
+        "pl"       "{olive}{1}{default} rzucił kością z {olive}{2}{default} oczkami!\nWypadła liczba {blue}{3}{default}!"
+    }
+}

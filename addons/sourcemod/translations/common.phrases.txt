@@ -1,0 +1,318 @@
+"Phrases"
+{
+	"Yes"
+	{
+		"en"			"Yes"
+		"pl"			"Tak"
+	}
+	
+	"No"
+	{
+		"en"			"No"
+		"pl"			"Nie"
+	}
+
+	"No matching client"
+	{
+		"en"			"No matching client was found."
+		"pl"			"Nie znaleziono użytkownika pasującegi do podanych kryteriów."
+	}
+	
+	"No matching clients"
+	{
+		"en"			"No matching clients were found."
+		"pl"			"Nie znaleziono użytkowników pasujących do podanych kryteriów."
+	}
+	
+	"More than one client matches"
+	{
+		"#format"		"{1:s}"
+		"en"			"More than one client matches the pattern \"{1}\""
+		"pl"			"Więcej niż jeden użytkownik pasuje do podanych kryteriów \"{1}\""
+	}
+	
+	"More than one client matched"
+	{
+		"en"			"More than one client matched the given pattern."
+		"pl"			"Więcej niż jeden użytkownik pasuje do podanych kryteriów."
+	}
+	
+	"Player no longer available"
+	{
+		"en"			"The player you selected is no longer available."
+		"pl"			"Wybrany gracz nie jest już dostępny."
+	}
+	
+	"Kick player"
+	{
+		"en"			"Kick player"
+		"pl"			"Wyrzuć gracza"
+	}
+	
+	"Kicked by admin"
+	{
+		"en"			"Kicked by administrator"
+		"pl"			"Wyrzucony przez administratora"
+	}
+	
+	"Changing map"
+	{
+		"#format"		"{1:s}"
+		"en"			"Changing map to {1}..."
+		"pl"			"Zmienianie mapy na {1}..."
+	}
+	
+	"Map was not found"
+	{
+		"#format"		"{1:s}"
+		"en"			"Map {1} was not found."
+		"pl"			"Mapa {1} nie znaleziona."
+	}
+	
+	"Unable to target"
+	{
+		"en"			"You cannot target this player."
+		"pl"			"Nie możesz wybrać tego gracza."
+	}
+	
+	"Name"
+	{
+		"en"			"Name"
+		"pl"			"Nazwa"
+	}
+	
+	"Access"
+	{
+		"en"			"Access"
+		"pl"			"Dostęp"
+	}
+	
+	"See console for output"
+	{
+		"en"			"See console for output."
+		"pl"			"Wyświetl konsole, aby zobaczyć wyniki."
+	}
+	
+	"Cannot target bot"
+	{
+		"en"			"Unable to perform this command on a bot."
+		"pl"			"Nie można wykonać tej komendy na bocie."
+	}
+	
+	"Unable to find cvar"
+	{
+		"#format"		"{1:s}"
+		"en"			"Unable to find cvar: {1}"
+		"pl"			"Nie znaleziono zmienną cvar: {1}"
+	}
+	
+	"No access to cvar"
+	{
+		"en"			"You do not have access to this cvar."
+		"pl"			"Nie masz dostępu do tej zmiennej cvar."
+	}
+	
+	"Value of cvar"
+	{
+		"#format"		"{1:s},{2:s}"
+		"en"			"Value of cvar \"{1}\": \"{2}\""
+		"pl"			"Wartość zmiennej cvar \"{1}\": \"{2}\""
+	}
+	
+	"Cvar changed"
+	{
+		"#format"		"{1:s},{2:s}"
+		"en"			"Changed cvar \"{1}\" to \"{2}\"."
+		"pl"			"Zmieniono zmienną cvar \"{1}\" to \"{2}\"."
+	}
+	
+	"Config not found"
+	{
+		"#format"		"{1:s}"
+		"en"			"Config file \"{1}\" not found."
+		"pl"			"Plik konfiguracyjny \"{1}\" nie znaleziony."
+	}
+	
+	"Executed config"
+	{
+		"#format"		"{1:s}"
+		"en"			"Executed config \"{1}\"."
+		"pl"			"Wykonano plik konfiguracyjny \"{1}\"."
+	}
+	
+	"Admin cache refreshed"
+	{
+		"en"			"Admin cache has been refreshed."
+		"pl"			"Pamięć podręczna administratorów została odświeżona."
+	}	
+	
+	"Invalid Amount"
+	{
+		"en"			"Invalid amount specified"
+		"pl"			"Nieprawidłowa ilość podana"
+	}
+
+	"Cannot be performed on dead"
+	{
+		"#format"		"{1:s}"
+		"en"			"This action cannot be performed on dead client \"{1}\""
+		"pl"			"Ta czynność nie może być wykonana na martwym graczu \"{1}\""
+	}
+	
+	"Player has since died"
+	{
+		"en"			"Action cannot be performed, the player has since died."
+		"pl"			"Czynność nie może być wykonana, ten gracz umarł."
+	}
+	
+	"Vote in Progress"
+	{
+		"en"			"A vote is already in progress."
+		"pl"			"Głosowanie jest już rozpoczęte."
+	}
+	
+	"Vote Not In Progress"
+	{
+		"en"			"A vote is not in progress at this time."
+		"pl"			"Nie ma żadnego głosowanie w tej chwili."
+	}
+	
+	"Cancelled Vote"
+	{
+		"en"			"Cancelled the vote."
+		"pl"			"Anulowano głosowanie."
+	}
+
+	"Cancel vote"
+	{
+		"en"			"Cancel vote"
+		"pl"			"Anuluj głosowanie"
+	}
+	
+	"Vote Select"
+	{
+		"#format"		"{1:s},{2:s}"
+		"en"			"{1} has chosen {2}."
+		"pl"			"Gracz {1} wybrał {2}."
+	}	
+	
+	"No Votes Cast"
+	{
+		"en"			"No votes were cast."
+		"pl"			"Żadne głosy nie zostały oddane."
+	}	
+	
+	"Vote Delay Minutes"
+	{
+		"#format"		"{1:d}"
+		"en"			"You must wait {1} minutes before starting another vote."
+		"pl"			"Musisz zaczekać {1} minut, aby rozpocząć kolejne głosowanie."
+	}
+	
+	"Vote Delay Seconds"
+	{
+		"#format"		"{1:d}"
+		"en"			"You must wait {1} seconds before starting another vote."
+		"pl"			"Musisz zaczekać {1} sekund, aby rozpocząć kolejne głosowanie."
+	}
+
+	"Could not connect to database"
+	{
+		"en"			"Could not connect to the database."
+		"pl"			"Nie udało się połączyć z bazą danych."
+	}
+
+	"Failed to query database"
+	{
+		"en"			"Failed to query database."
+		"pl"			"Nie udało się wysłać zapytania do bazy danych."
+	}
+
+	"Invalid SteamID specified"
+	{
+		"en"			"You have specified an invalid Steam ID (must start with 'STEAM_')."
+		"pl"			"Podałeś nieprawidłowy identyfikator Steam (ID musi się zaczynać od 'STEAM_')."
+	}
+	
+	"Reload admins"
+	{
+		"en"			"Reload admins"
+		"pl"			"Reload admins"
+	}
+
+	"Command is in-game only"
+	{
+		"en"			"This command can only be used in-game."
+		"pl"			"Ta komenda może być użyta tylko w grze."
+	}
+	
+	"Target must be dead"
+	{
+		"en"			"This command can only be used on dead players."
+		"pl"			"Ta komenda może być użyta tylko na martwych graczach."
+	}
+	
+	"Target must be alive"
+	{
+		"en"			"This command can only be used on alive players."
+		"pl"			"Ta komenda może być użyta tylko na żywych graczach."
+	}
+	
+	"Target is not in game"
+	{
+		"en"			"The given player is not fully in-game yet."
+		"pl"			"Podany gracz nie jest jeszcze w pełni załadowany w grze."
+	}
+	
+	"Cannot participate in vote"
+	{
+		"en"			"You cannot participate in this vote."
+		"pl"			"Nie możesz brać udziału w tym głosowaniu."
+	}
+	
+	"Cannot change vote"
+	{
+		"en"			"You cannot change your selection for this vote."
+		"pl"			"Nie możesz zmienić swojego głosu w tym głosowaniu."
+	}
+	
+	"On"
+	{
+		"en"			"On"
+		"pl"			"Włączony"
+	}
+	
+	"Off"
+	{
+		"en"			"Off"
+		"pl"			"Wyłączony"
+	}
+	
+	"Say all"
+	{
+		"#format"		"{1:s}"
+		"en"			"(ALL) {1}"
+		"pl"			"(WSZYSCY) {1}"
+	}
+	
+	"Chat admins"
+	{
+		"#format"		"{1:N}"
+		"en"			"(ADMINS) {1}"
+		"pl"			"(ADMINI) {1}"
+	}
+	
+	"Chat to admins"
+	{
+		"#format"		"{1:N}"
+		"en"			"(TO ADMINS) {1}"
+		"pl"			"(DO ADMINÓW) {1}"
+	}
+	
+	"Private say to"
+	{
+		"#format"		"{1:N},{2:N}"
+		"en"			"(Private to {1}) {2}"
+		"pl"			"(Wiadomość do {1}) {2}"
+	}
+}

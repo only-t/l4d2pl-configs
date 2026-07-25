@@ -1,0 +1,175 @@
+"Phrases"
+{
+    "Tag"
+    {
+        "en"        "{blue}<{green}BossVote{blue}>{default}"
+        "pl"        "{blue}<{green}BossVote{blue}>{default}"
+    }
+    // RunVoteChecks
+    "NotAvailable"
+    {
+        "en"        "Boss voting is not available on this map."
+        "pl"        "BossVote jest niedostępny na tej mapie."
+    }
+    "Available"
+    {
+        "en"        "Boss voting is only available during ready up."
+        "pl"        "BossVote jest dostępny tylko podczas fazy przygotowania."
+    }
+    "FirstRound"
+    {
+        "en"        "Boss voting is only available during the first round of a map."
+        "pl"        "BossVote jest dostępny tylko podczas pierwszej połowy rundy na mapie."
+    }
+    "NotAvailableForSpec"
+    {
+        "en"        "Boss voting is not available for spectators."
+        "pl"        "BossVote jest niedostępny dla obserwatorów."
+    }
+    "CannotBeCalled"
+    {
+        "en"        "Boss Vote cannot be called right now..."
+        "pl"        "Nie można w tej chwili użyć BossVote..."
+    }
+    // VoteBossCmd
+    "Usage"
+    {
+        "en"        "Usage: !voteboss {olive}<{default}tank{olive}> <{default}witch{olive}>{default}."
+        "pl"        "Komenda: !voteboss {olive}<{default}tank{olive}> <{default}witch{olive}>{default}."
+    }
+    "Usage2"
+    {
+        "en"        "Use {default}\"{blue}0{default}\" for {olive}No Spawn{default}, \"{blue}-1{default}\" for {olive}Ignorance."
+        "pl"        "Wpisz {default}\"{blue}0{default}\", aby {olive}wyłączyć spawn{default}, \"{blue}-1{default}\", aby {olive}wyłączyć wpływ{default} tego pluginu na spawny."
+    }
+    "Invalid"
+    {
+        "en"        "Percentages are {olive}invalid{default}."
+        "pl"        "Podane procenty są {olive}niepoprawne{default}."
+    }
+    "TankStatic"
+    {
+        "en"        "Tank spawn is static and can not be changed on this map."
+        "pl"        "Tank na tej mapie jest statyczny, nie można zmienić jego spawnu."
+    }
+    "WitchStatic"
+    {
+        "en"        "Witch spawn is static and can not be changed on this map."
+        "pl"        "Witch na tej mapie jest statyczna, nie można zmienić jej spawnu."
+    }
+    "TankBanned"
+    {
+        "en"        "Tank percentage is {blue}banned{default}."
+        "pl"        "Podany procent jest {blue}zablokowany{default}."
+    }
+    "WitchBanned"
+    {
+        "en"        "Witch percentage is {blue}banned{default}."
+        "pl"        "Podany procent jest {blue}zablokowany{default}."
+    }
+    "SetBosses"
+    {
+        "en"        "Set Tank to: %s and Witch to: %s?"
+        "pl"        "Ustaw Tanka na: %s i Witch na: %s?"
+    }
+    "SetTank"
+    {
+        "en"        "Set Tank to: %s and Witch to: Disabled?"
+        "pl"        "Ustaw Tanka na: %s i Witch na: Wyłączona?"
+    }
+    "SetOnlyTank"
+    {
+        "en"        "Set Tank to: %s?"
+        "pl"        "Ustaw Tanka na: %s?"
+    }
+    "SetWitch"
+    {
+        "en"        "Set Tank to: Disabled and Witch to: %s?"
+        "pl"        "Ustaw Tanka na: Wyłączony i Witch na: %s?"
+    }
+    "SetOnlyWitch"
+    {
+        "en"        "Set Witch to: %s?"
+        "pl"        "Ustaw Witch na: %s?"
+    }
+    "SetBossesDisabled"
+    {
+        "en"        "Set Bosses to: Disabled?"
+        "pl"        "Ustaw spawny bossów na: Wyłączone?"
+    }
+    "SetTankDisabled"
+    {
+        "en"        "Set Tank to: Disabled?"
+        "pl"        "Ustaw Tanka na: Wyłączony?"
+    }
+    "SetWitchDisabled"
+    {
+        "en"        "Set Witch to: Disabled?"
+        "pl"        "Ustaw Witch na: Wyłączona?"
+    }
+    // BossVoteResultHandler
+    "OnlyReadyUp"
+    {
+        "en"        "Spawns can only be set during ready up."
+        "pl"        "Spawny bossów mogą być ustawiane tylko podczas fazy przygotowania."
+    }
+    "SettingBoss"
+    {
+        "en"        "Setting Boss Spawns..."
+        "pl"        "Ustawianie spawnu bossów..."
+    }
+    "SettingTank"
+    {
+        "en"        "Setting Tank Spawn..."
+        "pl"        "Ustawianie spawnu Tanka..."
+    }
+    "SettingWitch"
+    {
+        "en"        "Setting Witch Spawn..."
+        "pl"        "Ustawianie spawnu Witch..."
+    }
+    "SettingBossDisabled"
+    {
+        "en"        "Setting Boss Disabled..."
+        "pl"        "Wyłączanie bossów..."
+    }
+    // ForceTankCommand
+    "CommandNotAvailable"
+    {
+        "en"        "Command not available on this map."
+        "pl"        "Komenda niedostępna na tej mapie."
+    }
+    "TankSpawnStatic"
+    {
+        "en"        "Tank spawn is static and can not be changed on this map."
+        "pl"        "Tank na tej mapie jest statyczny, nie można zmienić jego spawnu."
+    }
+    "PercentageInvalid"
+    {
+        "en"        "Percentage is {blue}invalid{default}."
+        "pl"        "Podany procent jest {blue}niepoprawny{default}."
+    }
+    "Percentagebanned"
+    {
+        "en"        "Percentage is {blue}banned{default}."
+        "pl"        "Podany procent jest {blue}niepoprawny{default}."
+    }
+    "TankSpawnAdmin"
+    {
+		"#format"   "{1:i},{2:s}" // 1:p_iRequestedPercent 2:clientName
+        "en"        "Tank spawn set to {olive}{1}%{default} by Admin {blue}{2}{default}."
+        "pl"        "Spawn Tanka ustawiony na {olive}{1}%{default} przez Admina {blue}{2}{default}."
+    }
+    // ForceWitchCommand
+    "WitchSpawnStatic"
+    {
+        "en"        "Witch spawn is static and can not be changed on this map."+
+        "pl"        "Witch na tej mapie jest statyczna, nie można zmienić jej spawnu."
+    }
+    "WitchSpawnAdmin"
+    {
+		"#format"   "{1:i},{2:s}" // 1:p_iRequestedPercent 2:clientName
+        "en"        "Witch spawn set to {olive}{1}%{default} by Admin {blue}{2}{default}."
+        "pl"        "Spawn Witch ustawiony na {olive}{1}%{default} przez Admina {blue}{2}{default}."
+    }
+}

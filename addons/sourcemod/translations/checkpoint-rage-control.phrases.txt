@@ -1,0 +1,18 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"en"    "[{green}!{default}]"
+		"pl"    "[{green}!{default}]"
+	}
+	"LoseFrustration"
+	{
+		"en"	"{red}Tank{default} will {green}still lose{default} frustration while survivors are in {olive}saferoom{default}."
+		"pl"	"{red}Tank{default} nadal {green}będzie tracił{default} furie podczas gdy ocalali stoją w {olive}saferoomie{default}."
+	}
+	"KeepFrustration"
+	{
+		"en"	"{red}Tank{default} will {green}not lose{default} frustration while survivors are in {olive}saferoom{default}."
+		"pl"	"{red}Tank{default} {green}nie będzie tracił{default} furii podczas gdy ocalali stoją w {olive}saferoom{default}."
+	}
+}

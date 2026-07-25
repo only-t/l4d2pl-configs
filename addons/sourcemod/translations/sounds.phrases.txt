@@ -1,0 +1,9 @@
+"Phrases"
+{
+	"Played sound to target"
+	{
+		"#format"		"{1:t}"
+		"en"			"Played sound to {1}"
+		"pl"			"Odtworzono dźwięk dla {1}"
+	}
+}

@@ -1,0 +1,80 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"en"       "{blue}[{default}Confogl{blue}]{default}"
+		"pl"       "{blue}[{default}Confogl{blue}]{default}"
+	}
+	"TagNoColor"
+	{
+		"en"       "[Confogl]"
+		"pl"       "[Confogl]"
+	}
+	"MatchModeLoaded"
+	{
+		"en"       "Match mode loaded!"
+		"pl"       "Załadowano tryb rozgrywki!"
+	}
+	"ChangingMapForConfig"
+	{
+		"#format"  "{1:s}"
+		"en"       "Changing map to {green}{1}{default}!"
+		"pl"       "Zmienianie mapy na {green}{1}{default}!"
+	}
+	"RestartingMapForConfig"
+	{
+		"en"       "Restarting map!"
+		"pl"       "Restartowanie mapy"
+	}
+	"MatchModeUnloaded"
+	{
+		"en"       "Match mode unloaded!"
+		"pl"       "Tryb rozgrywki wyłączony!"
+	}
+	"LoadingConfig"
+	{
+		"#format"  "{1:s}"
+		"en"       "Loading '{olive}{1}{default}'."
+		"pl"       "Ładowanie '{olive}{1}{default}'."
+	}
+	"ConfigNotFoundLoadingDefault"
+	{
+		"#format"  "{1:s}"
+		"en"       "Config '{olive}{1}{default}' not found, using default config!"
+		"pl"       "Plik konfiguracyjny '{olive}{1}{default}' nie znaleziony, ładowanie podstawowych konfiguracji!"
+	}
+    "ForceConfigNotSpecified"
+    {
+		"en"       "Please specify a {olive}config{default} to load."
+		"pl"       "Proszę podać poprawny {olive}plik konfiguracyjny{default} do załadowania."
+    }
+    "ForceConfigNotSpecifiedNoColor"
+    {
+		"en"       "Please specify a {olive}config{default} to load."
+		"pl"       "Proszę podać poprawny plik konfiguracyjny do załadowania."
+    }
+	"ConfigNotFoundNoColor"
+	{
+		"#format"  "{1:s}"
+		"en"       "Config {1} not found!"
+		"pl"       "Plik konfiguracji {1} nie znaleziony!"
+	}
+	"ConfigNotFound"
+	{
+		"#format"    "{1:s}"
+		"en"         "Config '{olive}{1}{default}' not found!"
+		"pl"         "Plik konfiguracji '{olive}{1}{default}' nie znaleziony!"
+	}
+	"MapNotFoundNoColor"
+	{
+		"#format"    "{1:s}"
+		"en"         "Map {1} not found!"
+		"pl"         "Mapa {1} nie znaleziona!"
+	}
+	"MapNotFound"
+	{
+		"#format"    "{1:s}"
+		"en"         "Map '{olive}{1}{default}' not found!"
+		"pl"         "Mapa '{olive}{1}{default}' nie znaleziona!"
+	}
+}

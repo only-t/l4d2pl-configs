@@ -1,0 +1,38 @@
+"Phrases"
+{
+	"Door_Open"
+	{
+		"en"		"{default}[{olive}Saferoom{default}] Door opened by {olive}%N{default}"
+		"pl"		"{default}[{olive}Saferoom{default}] Drzwi otwarte przez {olive}%N{default}"
+	}
+
+	"Door_Close"
+	{
+		"en"		"{default}[{olive}Saferoom{default}] Door closed by {olive}%N{default}"
+		"pl"		"{default}[{olive}Saferoom{default}] Drzwi zamknięte przez {olive}%N{default}"
+	}
+
+	"Door_Wait"
+	{
+		"en"		"{default}[{olive}Saferoom{default}] Door will unlock in {olive}%d{default} seconds"
+		"pl"		"{default}[{olive}Saferoom{default}] Drzwi otworzą się za {olive}%d{default} sekund(y)"
+	}
+
+	"Door_Unlocked"
+	{
+		"en"		"{default}[{olive}Saferoom{default}] Door {olive}opened{default}"
+		"pl"		"{default}[{olive}Saferoom{default}] Drzwi są {olive}otwarte{default}"
+	}
+
+	"Movement_Blocked"
+	{
+		"en"		"{default}[{olive}Saferoom{default}] Movement allowed in {olive}%d{default}"
+		"pl"		"{default}[{olive}Saferoom{default}] Poruszanie się odblokowane za {olive}%d{default}"
+	}
+
+	"Movement_Allowed"
+	{
+		"en"		"{default}[{olive}Saferoom{default}] Movement {olive}allowed{default}!"
+		"pl"		"{default}[{olive}Saferoom{default}] Poruszanie się {olive}odblokowane{default}!"
+	}
+}

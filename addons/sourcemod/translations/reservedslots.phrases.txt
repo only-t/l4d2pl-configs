@@ -1,0 +1,8 @@
+"Phrases"
+{
+	"Slot reserved"
+	{
+		"en"			"Dropped due to slot reservation"
+		"pl"			"PLACEHOLDER"
+	}
+}

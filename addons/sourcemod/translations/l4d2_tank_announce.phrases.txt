@@ -1,0 +1,18 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"en"	"{red}[{default}!{red}]"
+		"pl"	"{red}[{default}!{red}]"
+	}
+	"Spawned"
+	{
+		"en"	"{olive}Tank {default}({red}Control: %s{default}) has spawned!"
+		"pl"	"PLACEHOLDER"
+	}
+	"Spawned2"
+	{
+		"en"	"{olive}Tank {default}({red}Control: %N{default}) has spawned!"
+		"pl"	"PLACEHOLDER"
+	}
+}

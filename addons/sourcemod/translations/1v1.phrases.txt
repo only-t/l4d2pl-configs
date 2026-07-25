@@ -1,0 +1,24 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"en"		"[{olive}1v1{default}]"
+		"pl"		"[{olive}1v1{default}]"
+	}
+	"HealthRemaining"
+	{
+		"#format"   "{1:s},{2:s},{3:d}" // 1:sName 2:L4D2_InfectedNames[iZclass] 3:iRemainingHealth
+		"en"		"{red}{1}{default} ({green}{2}{default}) had {olive}{3}{default} health remaining!"
+		"pl"		"{red}{1}{default} ({green}{2}{default}) został z {olive}{3}{default} HP!"
+	}
+	"AI"
+	{
+		"en"		"AI"
+		"pl"		"AI"
+	}
+	"UMad"
+	{
+		"en"		"You don't have to be mad..."
+		"pl"		"Luźna foka byku..."
+	}
+}

@@ -1,0 +1,33 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"en"		"<{olive}Horde{default}>"
+		"pl"		"<{olive}Horde{default}>"
+	}
+	"TankPlay"
+	{
+		"en"		"Horde has {blue}paused{default} due to tank in play! Progressing by {blue}%0.1f%%{default} will start the horde."
+		"pl"		"PLACEHOLDER"
+	}
+	"UntilHordeStarts"
+	{
+		"en"		"{blue}%0.1f%%{default} left until horde starts..."
+		"pl"		"PLACEHOLDER"
+	}
+	"HordeResumed"
+	{
+		"en"		"Horde has {blue}resumed{default} at {green}%i%% strength{default}, pushing will increase the horde."
+		"pl"		"PLACEHOLDER"
+	}
+	"HordeStrength"
+	{
+		"en"		"Horde is at {green}%i%% strength{default}..."
+		"pl"		"PLACEHOLDER"
+	}
+	"HordeVeryStrength"
+	{
+		"en"		"{red}Survivors have pushed too far{default}, horde is at {green}100%% strength{default}!"
+		"pl"		"PLACEHOLDER"
+	}
+}

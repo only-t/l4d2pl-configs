@@ -1,0 +1,26 @@
+"Phrases"
+{
+	"Admin Menu"
+	{
+		"en"			"Admin Menu"
+		"pl"			"Menu Admina"
+	}
+	
+	"Player Commands"
+	{
+		"en"			"Player Commands"
+		"pl"			"Komendy gracza"
+	}
+
+	"Server Commands"
+	{
+		"en"			"Server Commands"
+		"pl"			"Komendy serwerowe"
+	}
+
+	"Voting Commands"
+	{
+		"en"			"Voting Commands"
+		"pl"			"Komendy głosowania"
+	}
+}

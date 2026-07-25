@@ -1,0 +1,45 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"en"       "[{green}SetScores{default}]"
+		"pl"       "[{green}SetScores{default}]"
+	}
+    "ObserverCantVote"
+    {
+        "en"       "Score voting isn't allowed for spectators."
+        "pl"       "Głosowanie o punkty nie jest dostępne dla obserwatorów."
+    }
+    "TooFewPlayersForVote"
+    {
+        "en"       "Score vote cannot be started. Not enough players."
+        "pl"       "Głosowanie o punkty nie może się w tej chwili rozpocząć. Za mało graczy."
+    }
+    "CantStartVote"
+    {
+        "en"       "Score vote cannot be started now."
+        "pl"       "Głosowanie o punkty nie może się w tej chwili rozpocząć."
+    }
+    "SetScoresByUser"
+    {
+        "#format"  "{1:d}{2:d}{3:s}"
+        "en"       "{default}Scores set to {olive}{1}{default} for {blue}Survivors{default} and {olive}{2}{default} for {red}Infected{default} by {olive}{3}{default}."
+        "pl"       "{default}Punkty ustawione na {olive}{1}{default} dla {blue}Ocalałych{default} i {olive}{2}{default} dla {red}Zarażonych{default} przez {olive}{3}{default}."
+    }
+    "SetScoresByVote"
+    {
+        "#format"  "{1:d}{2:d}"
+        "en"       "{default}Scores set to {olive}{1}{default} for {blue}Survivors{default} and {olive}{2}{default} for {red}Infected{default} by {olive}vote{default}."
+        "pl"       "{default}Punkty ustawione na {olive}{1}{default} dla {blue}Ocalałych{default} i {olive}{2}{default} dla {red}Zarażonych{default} przy użyciu {olive}głosowania{default}."
+    }
+    "CantChangeScoresNotDuringReadyUp"
+    {
+        "en"       "Scores can only be changed during readyup before the round starts."
+        "pl"       "Punkty mogą być zmieniane tylko podczas fazy przygotowywania."
+    }
+    "Usage"
+    {
+        "en"       "Usage: sm_setscores <survivor score> <infected score>"
+        "pl"       "Komenda: sm_setscores <punkty_ocalałych> <punkty_zarażonych>"
+    }
+}

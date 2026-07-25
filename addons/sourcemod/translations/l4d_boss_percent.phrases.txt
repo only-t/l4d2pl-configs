@@ -1,0 +1,68 @@
+"Phrases"
+{
+	"TagTank"
+	{
+		"en"	"<{olive}Tank{default}>"
+		"pl"	"<{olive}Tank{default}>"
+	}
+	"TagWitch"
+	{
+		"en"	"<{olive}Witch{default}>"
+		"pl"	"<{olive}Witch{default}>"
+	}
+	"TankOn"
+	{
+		"en"	"Tank: %d%%"
+		"pl"	"Tank: %d%%"
+	}
+	"WitchOn"
+	{
+		"en"	"Witch: %d%%"
+		"pl"	"Witch: %d%%"
+	}
+	"Disabled"
+	{
+		"en"	"Disabled"
+		"pl"	"Wyłączony"
+	}
+	"StaticSpawn"
+	{
+		"en"	"Static Spawn"
+		"pl"	"Statyczny spawn"
+	}
+	"None"
+	{
+		"en"	"None"
+		"pl"	"Brak"
+	}
+	"TankDisabled"
+	{
+		"en"	"Tank: Disabled"
+		"pl"	"Tank: Wyłączony"
+	}
+	"TankStatic"
+	{
+		"en"	"Tank: Static Spawn"
+		"pl"	"Tank: Statyczny spawn"
+	}
+	"TankNone"
+	{
+		"en"	"Tank: None"
+		"pl"	"Tank: Brak"
+	}
+	"WitchDisabled"
+	{
+		"en"	"Witch: Disabled"
+		"pl"	"Witch: Wyłączony"
+	}
+	"WitchStatic"
+	{
+		"en"	"Witch: Static Spawn"
+		"pl"	"Witch: Statyczny spawn"
+	}
+	"WitchNone"
+	{
+		"en"	"Witch: None"
+		"pl"	"Witch: Brak"
+	}
+}

@@ -1,0 +1,103 @@
+"Phrases"
+{
+    "Tag"
+    {
+        "en"    "[{olive}!{default}]"
+        "pl"    "[{olive}!{default}]"
+    }
+    "Disabled"
+    {
+        "en"    "Plugin is {red}Disabled{default}"
+        "pl"    "Plugin jest {red}wyłączony{default}"
+    }
+    "NoConsole"
+    {
+        "en"    "This command can't be used from console."
+        "pl"    "Ta komenda nie może być użyta w konsoli."
+    }
+    "ConfoglNotAvailable"
+    {
+        "en"    "Confogl is {red}not available{default}."
+        "pl"    "Confogl {red}nie jest dostępny{default}."
+    }
+    "CedaGame"
+    {
+        "en"    "It is not allowed to run this command in a {red}cedapug match{default}"
+        "pl"    "Użycie tej komendy nie jest dozwolone podczas {red}meczu cedapug{default}"
+    }
+    "Title_Match"
+    {
+        "en"    "Select match mode:"
+        "pl"    "Wybierz tryb rozgrywki:"
+    }
+    "Title_Config"
+    {
+        "en"    "Select type %s:"
+        "pl"    "Wybierz typ %s:"
+    }
+    "ConfigNotFound"
+    {
+        "en"    "No configs for such mode were found."
+        "pl"    "Nie znaleziono konfiguracji pod wybrany tryb rozgrywki."
+    }
+    "NoSpec"
+    {
+        "en"    "Voting cannot be initiated by spectators."
+        "pl"    "Głosowanie nie może zostać rozpoczęte przez obserwatorów."
+    }
+    "MatchLoaded"
+    {
+        "en"    "Matchmode already loaded!"
+        "pl"    "Tryb rozgrywki został już załadowany!"
+    }
+    "NotEnoughPlayers"
+    {
+        "en"    "Vote cannot be started. {red}Not enough players{default} ({red}%d{default}/{green}%d{default})."
+        "pl"    "Głosowanie nie może się rozpocząć. {red}Za mało graczy{default} ({red}%d{default}/{green}%d{default})."
+    }
+    "Title_LoadConfig"
+    {
+        "en"    "Load Confogl '%s' config?"
+        "pl"    "Załadować konfigurację Confogl '%s'?"
+    }
+    "VoteInProgress"
+    {
+        "en"    "{red}Vote in progress{default}, please wait {green}%d{default} seconds."
+        "pl"    "{red}Głosowanie jest już rozpoczęte{default}, zaczekaj {green}%d{default} sekund(y)."
+    }
+    "VotePass_Loading"
+    {
+        "en"    "Matchmode loading..."
+        "pl"    "Ładowanie trybu rozgrywki..."
+    }
+    "MatchNotLoaded"
+    {
+        "en"    "{red}No matchmode{default} loaded."
+        "pl"    "{red}Żaden tryb rozgrywki{default} nie jest załadowany."
+    }
+    "PlayersConnecting"
+    {
+        "en"    "Vote cannot be started. Players are connecting."
+        "pl"    "Głosowanie nie może się rozpocząć. Gracze są w trakcie łączenia się z serwerem."
+    }
+    "Title_OffConfogl"
+    {
+        "en"    "Turn off Confogl?"
+        "pl"    "Wyłączyć Confogl?"
+    }
+    "VotePass_Unloading"
+    {
+        "en"    "Confogl unloading..."
+        "pl"    "Wyłączanie Confogl..."
+    }
+    "Title_ChangeConfogl"
+    {
+        "en"    "Change Confogl config to '%s'?"
+        "pl"    "Zmienić konfigurację Confogl na '%s'?"
+    }
+    "VotePass_Changed"
+    {
+        "en"    "Matchmode Changed..."
+        "pl"    "Tryb rozgrywki zmieniony..."
+    }
+}

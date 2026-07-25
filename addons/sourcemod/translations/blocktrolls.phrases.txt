@@ -1,0 +1,23 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"en"    "[{green}!{default}]"
+		"pl"    "[{green}!{default}]"
+	}
+	"VotingNotEnabled"
+	{
+		"en"	"Voting is not enabled until {olive}40s{default} into the round."
+		"pl"	"Głosowanie zablokowane do momentu upłynięcia {olive}40s{default} po rozpoczęciu rundy."
+	}
+	"NotConsoleVote"
+	{
+		"en"	"[!] You must be ingame to vote."
+		"pl"	"[!] Musisz być w grze, aby głosować."
+	}
+	"NotSpectatorVote"
+	{
+		"en"	"{olive}Spectator{default} can't vote."
+		"pl"	"{olive}Obserwatorzy{default} nie mogą głosować."
+	}
+}

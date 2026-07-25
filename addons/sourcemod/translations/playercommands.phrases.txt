@@ -1,0 +1,53 @@
+"Phrases"
+{
+	"Name changed"
+	{
+		"en"			"An admin has changed your name"
+		"pl"			"Admin zmienił twój nick"
+	}
+
+	"Renamed target"
+	{
+		"#format"		"{1:t}"
+		"en"			"Renamed {1}."
+		"pl"			"Zmieniono nick {1}."
+	}
+
+	"Rename player"
+	{
+		"en"			"Rename player"
+		"pl"			"Zmieniono nick gracza"
+	}
+	
+	"Slap player"
+	{
+		"en"			"Slap player"
+		"pl"			"Uderz gracza"
+	}
+
+	"Slap damage"
+	{
+		"en"			"Slap damage"
+		"pl"			"Obrażenia uderzenia"
+	}
+	
+	"Slay player"
+	{
+		"en"			"Slay player"
+		"pl"			"Zgładź gracza"
+	}
+	
+	"Slapped target"
+	{
+		"#format"		"{1:t}"
+		"en"			"Slapped {1}."
+		"pl"			"Uderzono {1}."
+	}
+	
+	"Slayed target"
+	{
+		"#format"		"{1:t}"
+		"en"			"Slayed {1}."
+		"pl"			"Zgładzono {1}."
+	}
+}

@@ -1,0 +1,92 @@
+"Phrases"
+{
+	"Gag/Mute player"
+	{
+		"en"			"Gag/Mute player"
+		"pl"			"Gaguj/Wycisz gracza"
+	}
+	
+	"Choose Type"
+	{
+		"en"			"Choose Type"
+		"pl"			"Wybierz rodzaj"
+	}
+	
+	"Gagged target"
+	{
+		"#format"		"{1:t}"
+		"en"			"Gagged {1}."
+		"pl"			"Zgagowano gracza {1}."
+	}
+	
+	"Ungagged target"
+	{
+		"#format"		"{1:t}"
+		"en"			"Ungagged {1}."
+		"pl"			"Odgagowano gracza {1}."
+	}
+	
+	"Muted target"
+	{
+		"#format"		"{1:t}"
+		"en"			"Muted {1}."
+		"pl"			"Wyciszono gracza {1}."
+	}
+	
+	"Unmuted target"
+	{
+		"#format"		"{1:t}"
+		"en"			"Unmuted {1}."
+		"pl"			"Odciszono gracza {1}."
+	}
+	
+	"Silenced target"
+	{
+		"#format"		"{1:t}"
+		"en"			"Silenced {1}."
+		"pl"			"Wyciszono gracza {1}."
+	}
+	
+	"Unsilenced target"
+	{
+		"#format"		"{1:t}"
+		"en"			"Unsilenced {1}."
+		"pl"			"Odciszono gracza {1}."
+	}
+	
+	"Mute Player"
+	{
+		"en"			"Mute Player"
+		"pl"			"Wycisz gracza"
+	}
+	
+	"UnMute Player"
+	{
+		"en"			"UnMute Player"
+		"pl"			"Wycisz gracza"
+	}
+	
+	"Gag Player"
+	{
+		"en"			"Gag Player"
+		"pl"			"Gaguj gracza"
+	}
+	
+	"UnGag Player"
+	{
+		"en"			"UnGag Player"
+		"pl"			"Odgaguj gracza"
+	}
+	
+	"Silence Player"
+	{
+		"en"			"Silence Player"
+		"pl"			"Wycisz gracza"
+	}
+	
+	"UnSilence Player"
+	{
+		"en"			"UnSilence Player"
+		"pl"			"Odcisz gracza"
+	}
+}

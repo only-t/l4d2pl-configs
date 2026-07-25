@@ -1,0 +1,227 @@
+"Phrases"
+{
+	"Tag"
+	{
+		"en"	"{default}[{green}!{default}]"
+		"pl"	"{default}[{green}!{default}]"
+	}
+	"ClientFullyLoaded"
+	{
+		"en"	"{olive}%N {default}has fully loaded"
+		"pl"	"Gracz {olive}%N {default}został w pełni załadowany"
+	}
+	"PauseCommand"
+	{
+		"en"	"{olive}%N {blue}Paused{default}."
+		"pl"	"Gracz {olive}%N {blue}zpauzował{default}."
+	}
+	// PauseDelay_Timer
+	"PauseAction"
+	{
+		"en"	"{red}PAUSED"
+		"pl"	"{red}PAUZA"
+	}
+	"PauseDelay"
+	{
+		"en"	"{blue}Pausing in{default}: {olive}%d"
+		"pl"	"{blue}Pauza za{default}: {olive}%d"
+	}
+	// ForcePause_Cmd
+	"Crashed"
+	{
+		"en"	"{olive}Game {default}was {green}force paused {default}because a player has {blue}crashed{default}."
+		"pl"	"{olive}Mecz {default}został {green}zatrzymany {default}ponieważ jeden z graczy {blue}zcrashował{default}."
+	}
+	"ForcePause"
+	{
+		"en"	"A {green}force pause {default}is issued by {blue}Admin {default}({olive}%N{default})"
+		"pl"	"{green}Pauza {default}została wymuszona przez {blue}Admina {default}({olive}%N{default})"
+	}
+	// Unpause_Cmd
+	"UnpauseSurvivors"
+	{
+		"en"	"{olive}%N %s{default}marked {blue}%s {default}ready."
+		"pl"	"{olive}%N %s{default}oznaczył {blue}%s {default}jako gotowych."
+	}
+	"UnpauseInfected"
+	{
+		"en"	"{olive}%N %s{default}marked {red}%s {default}ready."
+		"pl"	"{olive}%N %s{default}oznaczył {red}%s {default}jako gotowych."
+	}
+	"UnpauseInitiator"
+	{
+		"en"	"{olive}%N {default}marked {green}Initiator {default}ready."
+		"pl"	"{olive}%N {default}oznaczył {green}inicjatora {default}jako gotowego."
+	}
+	"UnpauseAdminConfirm"
+	{
+		"en"	"{olive}Teams {default}are ready. Wait for {blue}Admin {default}to {green}confirm{default}."
+		"pl"	"{olive}Drużyny {default}są gotowe. Poczekaj na {blue}admina {default}, aby {green}zatwierdził{default} odpauzowanie."
+	}
+	// Unready_Cmd
+	"UnreadySurvivors"
+	{
+		"en"	"{olive}%N %s{default}marked {blue}%s {default}not ready."
+		"pl"	"{olive}%N %s{default}oznaczył {blue}%s {default}jako nie gotowych."
+	}
+	"UnreadyInfected"
+	{
+		"en"	"{olive}%N %s{default}marked {red}%s {default}not ready."
+		"pl"	"{olive}%N %s{default}oznaczył {red}%s {default}jako nie gotowych."
+	}
+	"UnreadyInitiator"
+	{
+		"en"	"{olive}%N {default}marked {green}Initiator {default}not ready."
+		"pl"	"{olive}%N {default}oznaczył {green}inicjatora {default}jako nie gotowego."
+	}
+	// void AsInitiator()
+	"AsInitiator"
+	{
+		"en"		"{default}as {green}Initiator "
+		"pl"		"{default}jako {green}inicjator "
+	}
+	// ForceUnpause_Cmd
+	"ForceUnpause"
+	{
+		"en"	"A {green}force unpause {default}is issued by {blue}Admin {default}({olive}%N{default})"
+		"pl"	"{green}Odpauzowanie {default}zostało wymuszone przez {blue}Admina {default}({olive}%N{default})"
+	}
+	// AddPauseCount
+	"PauseLimit"
+	{
+		"en"	"You have reached your pause limit."
+		"pl"	"Osiągnąłeś limit pauz."
+	}
+	// AttemptPause
+	"PauseDeferred"
+	{
+		"en"	"{red}Pause has been delayed due to a pick-up in progress!"
+		"pl"	"PLACEHOLDER"
+	}
+	// Pause
+	"PausePreventSpawn"
+	{
+		"en"	"{default}Your {red}Spawn {default}has been prevented because of the Pause"
+		"pl"	"{default}Twój {red}spawn {default}został zablokowany przez aktywną pauze"
+	}
+	// Show_Cmd
+	"PanelShow"
+	{
+		"en"	"Panel is now {blue}on{default}."
+		"pl"	"Panel pauzy został {blue}włączony{default}."
+	}
+	"PanelHide"
+	{
+		"en"	"Panel is now {red}off{default}."
+		"pl"	"Panel pauzy został {red}wyłączony{default}."
+	}
+	// UpdatePanel
+	"PanelSlots"
+	{
+		"en"	"▸ Server: %s\n▸ Slots: %d/%d"
+		"pl"	"▸ Serwer: %s\n▸ Miejsca: %d/%d"
+	}
+	"PanelDate"
+	{
+		"en"	"▸ %m/%d/%Y - %I:%M%p"
+		"pl"	"▸ %d/%m/%Y - %I:%M%p"
+	}
+	"PanelTitle"
+	{
+		"en"	"▸ Ready Status"
+		"pl"	"▸ Status Gotowości"
+	}
+	"RequireAdmin"
+	{
+		"en"	"->0. Require Admin to Unpause"
+		"pl"	"->0. Odpauzowanie wymaga decyzji admina"
+	}
+	"SurvivorUnPaused"
+	{
+		"en"	"->1. Survivors: [√]"
+		"pl"	"->1. Ocalali: [√]"
+	}
+	"SurvivorPaused"
+	{
+		"en"	"->1. Survivors: [X]"
+		"pl"	"->1. Ocalali: [X]"
+	}
+	"InfectedUnPaused"
+	{
+		"en"	"->2. Infected: [√]"
+		"pl"	"->2. Zarażeni: [√]"
+	}
+	"InfectedPaused"
+	{
+		"en"	"->2. Infected: [X]"
+		"pl"	"->2. Zarażeni: [X]"
+	}
+	"InitiatorUnPaused"
+	{
+		"en"	"->0. Initiator: [√]"
+		"pl"	"->0. Inicjator: [√]"
+	}
+	"InitiatorPaused"
+	{
+		"en"	"->0. Initiator: [X]"
+		"pl"	"->0. Inicjator: [X]"
+	}
+	"AutoPauseCrash"
+	{
+		"en"	"▸ Forced AutoPause -> Crash"
+		"pl"	"▸ Wymuszona Pauza -> Crash"
+	}
+	"ForcePauseAdmin"
+	{
+		"en"	"▸ Force Pause -> %s (Admin)"
+		"pl"	"▸ Wymuszona Pauza -> %s (Admin)"
+	}
+	"InitiatorPause"
+	{
+		"en"	"▸ Initiator -> %s (%s)"
+		"pl"	"▸ Inicjator -> %s (%s)"
+	}
+	"DurationPause"
+	{
+		"en"	"▸ Duration: %02d:%02d"
+		"pl"	"▸ Czas trwania: %02d:%02d"
+	}
+	// InitiateLiveCountdown
+	"CountdownCancelNotify"
+	{
+		"en"		"Say {olive}!ur {default}({olive}!unready{default}) to cancel"
+		"pl"		"Wpisz {olive}!ur {default}({olive}!unready{default}), aby anulować"
+	}
+	"GameisLive"
+	{
+		"en"		"Game is live!"
+		"pl"		"Mecz odpauzowany!"
+	}
+	"CountdownReadyDelay"
+	{
+		"en"		"{blue}Live in{default}: {olive}%d{default}..."
+		"pl"		"{blue}Rozpoczęcie za{default}: {olive}%d{default}..."
+	}
+	// CancelFullReady
+	"CountdownCancelled"
+	{
+		"en"		"{olive}%N {default}cancelled the countdown!"
+		"pl"		"{olive}%N {default}anulować odliczanie!"
+	}
+	// Callvote_Callback
+	"CallvoteNoSpec"
+	{
+		"en"		"You're unable to call votes as a spectator."
+		"pl"		"Nie możesz rozpocząć głosowania jako obserwator."
+	}
+	"CallvoteNoExploit"
+	{
+		"en"		"You've just switched Teams, you are unable to vote for a few seconds."
+		"pl"		"Dopiero co zmieniłeś drużynę, nie możesz rozpocząć głosowania przez kilka sekund."
+	}
+	"CallvoteCannotTargetAdmin"
+	{
+		"en"		"You may not kick Admins."
+		"pl"		"Nie możesz wyrzucać adminów."
+	}
+}

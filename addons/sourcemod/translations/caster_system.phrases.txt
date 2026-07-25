@@ -1,0 +1,176 @@
+"Phrases"
+{
+// The following uses bracket style color tags (see colors.inc)
+	"SelfCastNotAllowed"
+	{
+		"en"		"{blue}[{default}Cast{blue}] {default}You are not allowed to register as a caster {green}on this server{default}."
+		"pl"		"PLACEHOLDER"
+	}
+
+	"SelfCast1"
+	{
+		"en"		"{blue}[{default}Cast{blue}] {default}You have registered yourself as a caster."
+		"pl"		"PLACEHOLDER"
+	}
+
+	"SelfCast2"
+	{
+		"en"		"{blue}[{default}Cast{blue}] {default}Reconnect to make your Addons work."
+		"pl"		"PLACEHOLDER"
+	}
+
+	"RegCasterTarget"
+	{
+		"#format"	"{1:N}"
+		"en"		"{default}[{olive}!{default}] {blue}Admin {default}({olive}{1}{default}) has registered you as a caster"
+		"pl"		"PLACEHOLDER"
+	}
+
+	"Reconnect1"
+	{
+		"en"		"{blue}[{default}Reconnect{blue}] {default}You will be reconnected to the server.."
+		"pl"		"PLACEHOLDER"
+	}
+
+	"Reconnect2"
+	{
+		"en"		"{blue}[{default}Reconnect{blue}] {default}There's a black screen instead of a loading bar!"
+		"pl"		"PLACEHOLDER"
+	}
+
+	"UnregCasterTarget"
+	{
+		"#format"	"{1:N}"
+		"en"		"{default}[{olive}!{default}] {default}You are unregistered as a caster by {blue}Admin {default}({olive}{1}{default})"
+		"pl"		"PLACEHOLDER"
+	}
+	
+	"KickSpecsAdmin"
+	{
+		"#format"	"{1:N}"
+		"en"		"[{green}!{default}] {blue}Spectators {default}are kicked by {blue}Admin {default}({olive}{1}{default})"
+		"pl"		"PLACEHOLDER"
+	}
+	
+	"KickSpecsVoteSpec"
+	{
+		"en"		"[{olive}Cast{default}] {blue}Spectators {default}are not allowed to call a vote for {green}kicking specs{default}."
+		"pl"		"PLACEHOLDER"
+	}
+	
+	"VoteInProgress"
+	{
+		"en"		"[{olive}Cast{default}] There's {olive}a vote {green}in progress{default}."
+		"pl"		"PLACEHOLDER"
+	}
+	
+	"VoteDelay"
+	{
+		"#format"	"{1:d}"
+		"en"		"[{olive}Cast{default}] Wait for another {blue}{1}s {default}to call a vote."
+		"pl"		"PLACEHOLDER"
+	}
+	
+	"ForbidAddons"
+	{
+		"en"		"{blue}[{default}!{blue}] {default}Addons are now {green}forbidden {default}for casters."
+		"pl"		"PLACEHOLDER"
+	}
+	
+	"AllowAddons"
+	{
+		"en"		"{blue}[{default}!{blue}] {default}Addons are now {green}allowed {default}for casters."
+		"pl"		"PLACEHOLDER"
+	}
+	
+	"CasterCheck1"
+	{
+		"en"		"{default}<{olive}Cast{default}> Unregister from casting first before playing."
+		"pl"		"PLACEHOLDER"
+	}
+	
+	"CasterCheck2"
+	{
+		"en"		"{default}<{olive}Cast{default}> Use {green}!notcasting {default}/ {green}!uncast"
+		"pl"		"PLACEHOLDER"
+	}
+
+	
+// The following are not allowed to use any color tag
+	"RegCasterReply"
+	{
+		"#format"	"{1:N}"
+		"en"		"Registered {1} as a caster"
+		"pl"		"PLACEHOLDER"
+	}
+	
+	"CasterSteamIDError"
+	{
+		"en"		"Couldn't find Steam ID.  Check for typos and let the player get fully connected."
+		"pl"		"PLACEHOLDER"
+	}.
+
+	"UnregCasterNonAdmin"
+	{
+		"en"		"Only admins can remove other casters. Use sm_notcasting without arguments if you wish to remove yourself."
+		"pl"		"PLACEHOLDER"
+	}
+
+	"UnregCasterSuccess"
+	{
+		"#format"	"{1:N}"
+		"en"		"{1} is no longer a caster"
+		"pl"		"PLACEHOLDER"
+	}
+	
+	"CasterDBReset"
+	{
+		"en"		"[casters_database] Reset successfully"
+		"pl"		"PLACEHOLDER"
+	}
+	
+	"CasterDBAdd"
+	{
+		"#format"	"{1:s}"
+		"en"		"[casters_database] Added '{1}'"
+		"pl"		"PLACEHOLDER"
+	}
+	
+	"CasterDBRemove"
+	{
+		"#format"	"{1:s}"
+		"en"		"[casters_database] Removed '{1}'"
+		"pl"		"PLACEHOLDER"
+	}
+	
+	"CasterDBFound"
+	{
+		"#format"	"{1:s}"
+		"en"		"[casters_database] '{1}' already exists"
+		"pl"		"PLACEHOLDER"
+	}
+	
+	"CasterDBError"
+	{
+		"en"		"[casters_database] No args specified / empty buffer"
+		"pl"		"PLACEHOLDER"
+	}
+	
+	"KickSpecsVoteTitle"
+	{
+		"en"		"Kick Non-Admin & Non-Casting Spectators?"
+		"pl"		"PLACEHOLDER"
+	}
+	
+	"KickSpecsVoteSuccess"
+	{
+		"en"		"Ciao Spectators!"
+		"pl"		"PLACEHOLDER"
+	}
+	
+	"KickSpecsReason"
+	{
+		"en"		"No Spectators, please!"
+		"pl"		"PLACEHOLDER"
+	}
+}

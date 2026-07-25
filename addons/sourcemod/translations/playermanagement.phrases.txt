@@ -1,0 +1,48 @@
+"Phrases"
+{
+    "Tag"
+    {
+        "en"    "[{olive}!{default}]"
+        "pl"    "[{olive}!{default}]"
+    }
+    "Usage"
+    {
+        "en"    "{blue}Usage{default}"
+        "pl"    "{blue}Komendy{default}"
+    }
+    "NoSnoop"
+    {
+        "en"    "You Should Not {red}Snoop{default} on The Tank!"
+        "pl"    "PLACEHOLDER"
+    }
+    "BecomeSpectator"
+    {
+        "en"    "{teamcolor}%N{default} has become a spectator!"
+        "pl"    "{teamcolor}%N{default} dołączył do drużyny obserwatorów!"
+    }
+    "WhileCapped"
+    {
+        "en"    "{red}No spectating{default} while capped!"
+        "pl"    "{red}Dołączanie do obserwatorów{default} podczas bycia złapanym jest zablokowane!"
+    }
+    "FixBot"
+    {
+        "en"    "{teamcolor}%N{default} is attempting to fix bot counts"
+        "pl"    "PLACEHOLDER"
+    }
+    "FixBotConsole"
+    {
+        "en"    "Console is attempting to {red}fix bot counts{default}"
+        "pl"    "PLACEHOLDER"
+    }
+    "ValidTeams"
+    {
+        "en"    "Valid teams: %d = Spectators, %d = Survivors, %d = Infected"
+        "pl"    "Dostępne drużyny: %d = Obserwatorzy, %d = Ocalali, %d = Zarażeni"
+    }
+    "CouldNotSwitched"
+    {
+        "en"    "{teamcolor}%N{default} could not be switched because the target team was full or has no bot to take over."
+        "pl"    "PLACEHOLDER"
+    }
+}

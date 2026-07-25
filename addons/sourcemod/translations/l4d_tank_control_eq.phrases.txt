@@ -1,0 +1,56 @@
+"Phrases"
+{
+	"TagRage"
+	{
+		"en"		"{red}<{default}Tank Rage{red}>"
+		"pl"		"{red}<{default}Tank Rage{red}>"
+	}
+	"Refilled"
+	{
+		"en"		"{default}({green}%N{default}'s) {olive}Rage Meter {red}Refilled"
+		"pl"		"{olive}Licznik furii {default}({green}%N{default}) {red}odnowiony"
+	}
+	"RefilledBot"
+	{
+		"en"		"{olive}Rage Meter {red}Refilled"
+		"pl"		"{olive}Licznik furii {red}odnowiony"
+	}
+
+    "TagSelection"
+	{
+		"en"		"{red}<{default}Tank Selection{red}>"
+		"pl"		"{red}<{default}Tank Selection{red}>"
+	}
+    "YouBecomeTank"
+	{
+		"en"		"{green}You {default}will become the {red}Tank{default}!"
+		"pl"		"{green}Ty {default}staniesz się {red}Tankiem{default}!"
+	}
+   "BecomeTank"
+	{
+		"en"		"{olive}%N {default}will become the {red}Tank{default}!"
+		"pl"		"{olive}%N {default}stanie się {red}Tankiem{default}!"
+	}
+
+    "TagControl"
+	{
+		"en"		"{green}[{olive}Tank Control{green}]"
+		"pl"		"{green}[{olive}Tank Control{green}]"
+	}
+   "InvalidTarget"
+	{
+		"en"		"{default}Invalid Target. Unable to give Tank"
+		"pl"		"{default}Niepoprawny cel. Brak możliwości oddania Tanka"
+	}
+   "NoInfected"
+	{
+		"en"		"{olive}%N {default}is not on the infected team. Unable to give Tank"
+		"pl"		"{olive}%N {default}nie jest w drużynie zarażonych. Brak możliwości oddania Tanka"
+	}
+
+    "HintText"
+	{
+		"en"		"Rage Meter Refilled"
+		"pl"		"Licznik furii odnowiony"
+	}
+}
