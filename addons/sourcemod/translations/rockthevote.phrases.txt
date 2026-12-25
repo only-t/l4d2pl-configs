@@ -3,13 +3,13 @@
 	"Rock The Vote"
 	{
 		"en"			"Rock The Vote:"
-		"pl"			"PLACEHOLDER"
+		"pl"			"Rock The Vote"
 	}
 	
 	"RTV Not Allowed"
 	{
 		"en"			"Rock the Vote is not allowed yet."
-		"pl"			"Rock the Vote is not allowed yet."
+		"pl"			"PLACEHOLDER."
 	}
 	
 	"RTV Started"

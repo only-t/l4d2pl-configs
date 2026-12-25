@@ -8,11 +8,11 @@
 	"Spawned"
 	{
 		"en"	"{olive}Tank {default}({red}Control: %s{default}) has spawned!"
-		"pl"	"PLACEHOLDER"
+		"pl"	"{olive}Tank {default}({red}Control: %s{default}) pojawił się!"
 	}
 	"Spawned2"
 	{
 		"en"	"{olive}Tank {default}({red}Control: %N{default}) has spawned!"
-		"pl"	"PLACEHOLDER"
+		"pl"	"{olive}Tank {default}({red}Control: %N{default}) pojawił się!"
 	}
 }

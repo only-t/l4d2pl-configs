@@ -3,25 +3,25 @@
 	"Burn player"
 	{
 		"en"			"Burn player"
-		"pl"			"PLACEHOLDER"
+		"pl"			"Spal gracza"
 	}
 	
 	"FireBomb player"
 	{
 		"en"			"Firebomb player"
-		"pl"			"Firebomb player"
+		"pl"			"Zbombarduj gracza ogniem"
 	}
 	
 	"Freeze player"
 	{
 		"en"			"Freeze player"
-		"pl"			"Freeze player"
+		"pl"			"Zamroź gracza"
 	}
 	
 	"FreezeBomb player"
 	{
 		"en"			"Freezebomb player"
-		"pl"			"Freezebomb player"
+		"pl"			"Zbombarduj gracza mrozem"
 	}	
 	
 	"TimeBomb player"
@@ -33,91 +33,91 @@
 	"Beacon player"
 	{
 		"en"			"Beacon player"
-		"pl"			"Beacon player"
+		"pl"			"Postaw latarnie na graczu"
 	}
 	
 	"NoClip player"
 	{
 		"en"			"NoClip player"
-		"pl"			"NoClip player"
+		"pl"			"NoClipuj gracza"
 	}
 	
 	"Blind player"
 	{
 		"en"			"Blind player"
-		"pl"			"Blind player"
+		"pl"			"Oślep gracza"
 	}
 	
 	"Drug player"
 	{
 		"en"			"Drug player"
-		"pl"			"Drug player"
+		"pl"			"Odurz gracza"
 	}
 	
 	"Gravity player"
 	{
 		"en"			"Gravity player"
-		"pl"			"Gravity player"
+		"pl"			"Zmień grawitacje dla gracza"
 	}
 	
 	"Blind amount"
 	{
 		"en"			"How blind?"
-		"pl"			"How blind?"
+		"pl"			"Jak oślepić?"
 	}
 	
 	"Fully blind"
 	{
 		"en"			"Fully blind"
-		"pl"			"Fully blind"
+		"pl"			"W pełni"
 	}
 	
 	"Half blind"
 	{
 		"en"			"Half blind"
-		"pl"			"Half blind"
+		"pl"			"W połowie"
 	}
 	
 	"No blind"
 	{
 		"en"			"No blind"
-		"pl"			"No blind"
+		"pl"			"Wogóle"
 	}
 	
 	"Gravity amount"
 	{
 		"en"			"Gravity?"
-		"pl"			"Gravity?"
+		"pl"			"Grawitacja?"
 	}
 	
 	"Gravity Very High"
 	{
 		"en"			"Gravity Very High"
-		"pl"			"Gravity Very High"
+		"pl"			"Bardzo wysoka"
 	}
 	
 	"Gravity High"
 	{
 		"en"			"Gravity High"
-		"pl"			"Gravity High"
+		"pl"			"Wysoka"
 	}
 	
 	"Gravity Normal"
 	{
 		"en"			"Gravity Normal"
-		"pl"			"Gravity Normal"
+		"pl"			"Normalna"
 	}
 	
 	"Gravity Low"
 	{
 		"en"			"Gravity Low"
-		"pl"			"Gravity Low"
+		"pl"			"Niska"
 	}
 	
 	"Gravity Very Low"
 	{
 		"en"			"Gravity Very Low"
-		"pl"			"Gravity Very Low"
+		"pl"			"Bardzo nisko"
 	}
 	
 	"Set target on fire"
@@ -144,7 +144,7 @@
 	"Unfrozen"
 	{
 		"en"			"You are now unfrozen."
-		"pl"			"You are now unfrozen."
+		"pl"			"Zostałeś odmrożony."
 	}
 	
 	"You will be unfrozen"

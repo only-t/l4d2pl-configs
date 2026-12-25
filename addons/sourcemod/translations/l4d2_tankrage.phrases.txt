@@ -8,6 +8,6 @@
 	"SurvivorsRunBack"
 	{
 		"en"		"For every {olive}%i{green}%% {default}Survivors run back, the Tank will have their frustration frozen for {olive}%0.1f {green}seconds{default}."
-		"pl"		"PLACEHOLDER"
+		"pl"		"Za każde {olive}%i{green}%% {default} mapy, które ocalali przejdą w tył licznik furii Tanka zostanie zamrożony na {olive}%0.1f {green}sekund{default}."
 	}
 }

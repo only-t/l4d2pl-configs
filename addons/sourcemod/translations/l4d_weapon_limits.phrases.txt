@@ -8,6 +8,6 @@
 	"Full"
 	{
 		"en"		"This weapon group has reached its max of {green}%d{default}!"
-		"pl"		"PLACEHOLDER"
+		"pl"		"Ta grupa broni ma dozwoloną maksymalną ilość na drużyne równą {green}%d{default}!"
 	}
 }

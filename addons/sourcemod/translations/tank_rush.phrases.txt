@@ -3,21 +3,21 @@
 	"Tag"
 	{
 		"en"		"{red}[{default}NoTankRush{red}]"
-		"pl"		"PLACEHOLDER"
+		"pl"		"{red}[{default}NoTankRush{red}]"
 	}
 	"freeze"
 	{
 		"en"		"{red}Tank {default}has spawned. {olive}Freezing {default}distance points!"
-		"pl"		"PLACEHOLDER"
+		"pl"		"{red}Tank{default} się pojawił. Zdobywanie punktów za dystans zostało {olive}zamrożone{default}!"
 	}
 	"unfreeze"
 	{
 		"en"		"{red}Tank {default}is dead. {olive}Unfreezing {default}distance points!"
-		"pl"		"PLACEHOLDER"
+		"pl"		"{red}Tank{default} zginął. Punkty zostały {olive}odmrożone{default}!"
 	}
 	"saferoom"
 	{
 		"en"		"{red}Survivors {default}made it to the saferoom. {olive}Unfreezing {default}distance points!"
-		"pl"		"PLACEHOLDER"
+		"pl"		"{red}Ocalali{default} doszli do saferooma. Punkty zostały {olive}odmrożone{default}!"
 	}
 }

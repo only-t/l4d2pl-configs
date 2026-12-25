@@ -4,6 +4,6 @@
 	{
 		"#format"	"{1:N}"
 		"en"		"{red}[{default}Exploit{red}] {olive}{1} {default}tried skipping the Death Timer."
-		"pl"		"PLACEHOLDER"
+		"pl"		"{red}[{default}Exploit{red}] {olive}{1} {default} próbował pominąć czas odrodzenia."
 	}
 }

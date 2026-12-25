@@ -96,7 +96,7 @@
 	"PauseDeferred"
 	{
 		"en"	"{red}Pause has been delayed due to a pick-up in progress!"
-		"pl"	"PLACEHOLDER"
+		"pl"	"{red}Pauza została opóźniona z powodu podnoszenia!"
 	}
 	// Pause
 	"PausePreventSpawn"

@@ -3,6 +3,6 @@
 	"Slot reserved"
 	{
 		"en"			"Dropped due to slot reservation"
-		"pl"			"PLACEHOLDER"
+		"pl"			"Dropped due to slot reservation"
 	}
 }
